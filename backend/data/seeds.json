@@ -1,0 +1,16 @@
+{
+  "students": [
+    { "id": 1, "name": "Alice Student", "email": "alice@example.com" }
+  ],
+  "courses": [
+    { "id": 1, "title": "Intro to Algebra", "difficulty": "easy", "tags": ["math","algebra"] },
+    { "id": 2, "title": "Fractions and Ratios", "difficulty": "easy", "tags": ["math","fractions"] },
+    { "id": 3, "title": "Intermediate Algebra", "difficulty": "medium", "tags": ["math","algebra","polynomials"] },
+    { "id": 4, "title": "Intro to Biology", "difficulty": "easy", "tags": ["biology"] },
+    { "id": 5, "title": "Advanced Physics", "difficulty": "hard", "tags": ["physics"] },
+    { "id": 6, "title": "Data Structures", "difficulty": "medium", "tags": ["computer-science","data-structures"] }
+  ],
+  "progress": [
+    { "id": 1, "student_id": 1, "course_id": 1, "score": 55 }
+  ]
+}
